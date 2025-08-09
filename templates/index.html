@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stress Level Estimator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Stress Level Estimator</h1>
+    <p>Take a moment, breathe in, and tell us about your day.</p>
+
+    <form action="/predict" method="POST">
+        <input type="number" name="age" placeholder="Your Age" required>
+        <input type="number" name="sleep_hours" placeholder="Average Sleep Hours" step="0.1" required>
+        <input type="number" name="work_hours" placeholder="Work Hours Per Day" step="0.1" required>
+        <input type="number" name="physical_activity" placeholder="Physical Activity Hours" step="0.1" required>
+        <input type="number" name="mood_level" placeholder="Mood Level (1-10)" step="0.1" required>
+        <button type="submit">Check Stress Level</button>
+    </form>
+</div>
+</body>
+</html>
